@@ -19,7 +19,7 @@
         "@anycrawl/libs": "workspace:*",
         "@anycrawl/scrape": "workspace:*",
         "@anycrawl/search": "workspace:*",
-        "body-parser": "^2.2.0",
+        "body-parser": "^2.2.1",
         "cors": "^2.8.5",
         "express": "^5.1.0",
         "morgan": "^1.10.0",
